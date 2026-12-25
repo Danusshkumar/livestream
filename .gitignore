@@ -1,0 +1,7 @@
+*.class
+out/
+.idea/
+.vscode/
+.env
+.env.*
+.DS_Store
